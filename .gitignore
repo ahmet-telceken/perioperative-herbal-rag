@@ -1,0 +1,25 @@
+# Secrets
+.env
+secrets/
+
+# Knowledge-base source files (DrugBank content is licensed and must not be redistributed)
+data/knowledge_base/*
+!data/knowledge_base/README.md
+
+# Generated artefacts
+vector_store/
+outputs/
+03_answer_generation/*/outputs/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Office lock files and OS files
+~$*
+*.tmp.xlsx
+.DS_Store
+Thumbs.db
